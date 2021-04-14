@@ -1,3 +1,4 @@
 Welcome to the Leaguerboard wiki!
 
-Resources
+### Table of Contents
+* [Resources](https://github.com/deweesa/Leaguerboard/wiki/Resources)
