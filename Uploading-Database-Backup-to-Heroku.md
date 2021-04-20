@@ -14,6 +14,7 @@ In order to get a local version of your database up onto Heroku you will need to
 4. Then run the following Heroku cli command
 
     `$ heroku pg:backup:restore '$(s3_presigned_url)' DATABASE_URL`
+
      -Note: I (Asa) have to run this command with --app leagueboard at the end, you might have to too
 
 After confirming the restore, wait a couple of minutes and the new database should be up and running on Herkou. Even if the Heroku cli says the restoration is done, it takes a few minutes for it to go live.
